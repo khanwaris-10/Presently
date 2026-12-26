@@ -1,0 +1,4 @@
+<resources>
+    <string name="app_name">Presently</string>
+    <string name="widget_description">Shows today\'s classes and your overall attendance percentage.</string>
+</resources>
