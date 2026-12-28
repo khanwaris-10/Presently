@@ -1,6 +1,20 @@
-# Presently
+<p align="center">
+  <img src="fastlane/metadata/android/en-US/images/icon.png" alt="Presently logo" width="120" />
+</p>
+
+<h1 align="center">Presently</h1>
 
 An offline-first Android student attendance app built with **Kotlin**, **Jetpack Compose**, **Material 3**, **MVVM**, **Room**, **AlarmManager**, **Navigation Compose**, and **Glance**, styled with the **Aurora** dark frosted-glass design system.
+
+## Screenshots
+
+<p align="center">
+  <img src="fastlane/metadata/android/en-US/images/phoneScreenshots/1.jpeg" alt="Home screen" width="180" />
+  <img src="fastlane/metadata/android/en-US/images/phoneScreenshots/2.jpeg" alt="Subjects screen" width="180" />
+  <img src="fastlane/metadata/android/en-US/images/phoneScreenshots/3.jpeg" alt="Bunk Calculator" width="180" />
+  <img src="fastlane/metadata/android/en-US/images/phoneScreenshots/4.jpeg" alt="Test Marks" width="180" />
+  <img src="fastlane/metadata/android/en-US/images/phoneScreenshots/5.jpeg" alt="Exams" width="180" />
+</p>
 
 ## Aurora Design System
 
